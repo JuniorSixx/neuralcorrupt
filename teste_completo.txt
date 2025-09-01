@@ -1,0 +1,6 @@
+Este é um arquivo de teste completo para o Windows Optimizer v2.0
+Contém texto real para testar a criptografia XOR
+Data: 09/01/2025
+Hora: Teste de funcionalidade
+Este arquivo deve ser "otimizado" e depois restaurado
+Se você conseguir ler este texto após a otimização, algo está errado!
